@@ -2,74 +2,74 @@
 
 Self-hosted platforms and applications for building, deploying, and operating AI agents.
 
-_🚀 Last updated from snapshot: `2026-11-29 07:20 UTC`._
+_🚀 Last updated from snapshot: `2026-11-30 08:11 UTC`._
 
 | Rank | Repository | Radar | Stars | Stars 1d | Stars 3d | Stars 7d | Stars 30d | Stars 60d | Forks | Forks 7d | Forks 30d | Forks 60d | Updated | Latest release | License |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
-| 1 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 97 | 64,094 | 204 | 1,143 | 2,684 | 13,477 | 23,567 | 7,735 | 319 | 1,503 | 2,616 | 2026-11-29 | v1.7.4 (2026-11-20) | Apache-2.0 |
-| 2 | [nexu-io/html-anything](https://github.com/nexu-io/openmotion) | 95 | 17,327 | 309 | 832 | 2,484 | 8,019 | 8,346 | 1,733 | 281 | 842 | 863 | 2026-11-29 | v0.2.1 (2026-11-21) | Apache-2.0 |
-| 3 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 95 | 157,879 | 155 | 564 | 1,639 | 7,731 | 19,058 | 10,319 | 110 | 450 | 944 | 2026-11-29 | v4.0.44 (2026-11-27) | MIT |
-| 4 | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | 92 | 87,037 | 94 | 277 | 829 | 4,283 | 11,667 | 13,187 | 134 | 675 | 1,590 | 2026-10-16 | v0.1.2 (2026-03-07) | AGPL-3.0 |
-| 5 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 88 | 212,410 | 58 | 230 | 719 | 3,336 | 6,093 | 61,690 | 80 | 383 | 750 | 2026-11-29 | n8n@2.49.8 (2026-11-27) | Other |
-| 6 | [langgenius/dify](https://github.com/langgenius/dify) | 85 | 162,080 | 43 | 149 | 439 | 2,124 | 4,536 | 25,578 | 44 | 308 | 746 | 2026-11-29 | 1.20.0 (2026-11-18) | Other |
-| 7 | [Untrivial-ai/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 84 | 15,266 | 37 | 98 | 263 | 1,368 | 2,724 | 2,092 | 25 | 200 | 354 | 2026-11-29 | v0.15.7 (2026-11-28) | Apache-2.0 |
-| 8 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 82 | 85,925 | 37 | 92 | 337 | 1,232 | 2,676 | 12,134 | 62 | 260 | 587 | 2026-11-29 | v2.2.0 (2026-11-04) | MIT |
-| 9 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | 82 | 86,239 | 21 | 70 | 276 | 2,643 | 3,329 | 16,371 | 30 | 362 | 425 | 2026-11-29 | v2.3.6 (2026-11-24) | Other |
-| 10 | [danny-avila/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 81 | 47,630 | 30 | 90 | 232 | 1,157 | 2,494 | 9,831 | 58 | 278 | 585 | 2026-11-29 | - | MIT |
-| 11 | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 80 | 38,296 | 29 | 78 | 210 | 1,348 | 2,924 | 3,325 | 18 | 84 | 181 | 2026-11-27 | v2.3.0.post1 (2026-11-18) | Apache-2.0 |
-| 12 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 80 | 68,743 | 30 | 86 | 243 | 1,015 | 2,131 | 7,774 | 45 | 151 | 347 | 2026-11-24 | v1.20.0 (2026-11-17) | MIT |
-| 13 | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 78 | 53,956 | 19 | 65 | 228 | 863 | 1,693 | 5,286 | 38 | 143 | 259 | 2026-11-29 | v2.2.5 (2026-11-28) | AGPL-3.0 |
-| 14 | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 73 | 30,977 | 7 | 63 | 156 | 606 | 1,155 | 4,285 | 35 | 136 | 214 | 2026-11-28 | v3.8.0 (2026-11-09) | Apache-2.0 |
-| 15 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 72 | 19,656 | 7 | 47 | 126 | 908 | 1,286 | 2,818 | 19 | 161 | 220 | 2026-11-25 | v0.3.1 (2026-10-05) | MIT |
-| 16 | [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 72 | 34,572 | 12 | 56 | 143 | 668 | 1,340 | 3,620 | 21 | 91 | 159 | 2026-11-05 | v2.2.2 (2026-09-09) | Apache-2.0 |
-| 17 | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 69 | 50,607 | 12 | 53 | 112 | 541 | 1,277 | 4,658 | 24 | 100 | 176 | 2026-11-29 | v5.1.0 (2026-11-29) | MIT |
-| 18 | [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew) | 67 | 5,128 | 12 | 38 | 96 | 479 | 916 | 1,118 | 32 | 208 | 406 | 2026-11-29 | v0.13.1 (2026-11-22) | Apache-2.0 |
-| 19 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | 67 | 25,777 | 14 | 39 | 106 | 487 | 977 | 4,546 | 54 | 139 | 270 | 2026-11-29 | 0.94.0 (2026-11-25) | Other |
-| 20 | [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) | 67 | 15,613 | 12 | 46 | 100 | 380 | 832 | 8,614 | 0 | 6 | 18 | 2026-11-28 | v0.9.1 (2026-11-28) | Other |
-| 21 | [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) | 67 | 11,590 | 6 | 24 | 108 | 467 | 1,231 | 1,953 | 20 | 124 | 303 | 2026-11-29 | v0.23.0 (2026-11-19) | Apache-2.0 |
-| 22 | [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | 66 | 33,597 | 12 | 38 | 95 | 506 | 1,305 | 4,786 | 17 | 107 | 270 | 2026-11-29 | v5.1.3 (2026-11-16) | Other |
-| 23 | [trycompai/crm](https://github.com/trycompai/crm) | 65 | 12,310 | 6 | 19 | 92 | 545 | 1,337 | 1,838 | 20 | 99 | 280 | 2026-11-01 | v1.16.0 (2026-10-22) | MIT |
-| 24 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 64 | 48,127 | 9 | 43 | 91 | 444 | 948 | 10,452 | 11 | 42 | 76 | 2026-11-29 | 2.3.0 (2026-11-26) | MIT |
-| 25 | [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 63 | 38,352 | 9 | 32 | 71 | 511 | 1,411 | 4,318 | 1 | 105 | 216 | 2026-09-01 | v1.12.2 (2026-04-10) | MIT |
-| 26 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 61 | 38,281 | 10 | 24 | 78 | 381 | 738 | 2,569 | 9 | 40 | 72 | 2026-08-02 | 2.0.0-beta.28 (2026-03-26) | AGPL-3.0 |
-| 27 | [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) | 61 | 9,688 | 5 | 32 | 71 | 243 | 544 | 963 | 19 | 74 | 129 | 2026-11-29 | v2.0.5 (2026-11-28) | MIT |
-| 28 | [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser) | 59 | 14,427 | 10 | 33 | 61 | 221 | 580 | 1,552 | 7 | 41 | 87 | 2026-11-23 | v0.3.0 (2026-10-15) | Apache-2.0 |
-| 29 | [dataelement/bisheng](https://github.com/dataelement/bisheng) | 59 | 12,455 | 4 | 23 | 63 | 360 | 438 | 2,064 | 11 | 74 | 90 | 2026-11-28 | v3.0.2 (2026-11-17) | Apache-2.0 |
-| 30 | [ModelEngine-Group/nexent](https://github.com/ModelEngine-Group/nexent) | 58 | 6,294 | 9 | 31 | 59 | 208 | 393 | 795 | 10 | 31 | 61 | 2026-11-29 | v2.8.5 (2026-11-13) | MIT |
-| 31 | [simstudioai/sim](https://github.com/simstudioai/sim) | 56 | 30,234 | 8 | 21 | 60 | 292 | 480 | 3,924 | 7 | 54 | 75 | 2026-11-29 | v0.9.70 (2026-11-29) | Apache-2.0 |
-| 32 | [eigent-ai/eigent](https://github.com/eigent-ai/eigent) | 56 | 15,919 | 10 | 23 | 52 | 223 | 472 | 1,896 | 1 | 12 | 56 | 2026-11-27 | v1.0.8 (2026-11-17) | Apache-2.0 |
-| 33 | [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 53 | 16,844 | 7 | 20 | 44 | 186 | 404 | 1,553 | 17 | 31 | 74 | 2026-11-28 | v4.8.10 (2026-11-23) | Apache-2.0 |
-| 34 | [666ghj/BettaFish](https://github.com/666ghj/BettaFish) | 51 | 42,799 | 5 | 10 | 44 | 249 | 478 | 7,640 | -5 | 31 | 22 | 2026-10-16 | v3.0.0 (2025-12-23) | GPL-2.0 |
-| 35 | [iflytek/skillhub](https://github.com/iflytek/skillhub) | 48 | 5,505 | 0 | 4 | 53 | 168 | 312 | 823 | 0 | 9 | -22 | 2026-11-28 | v0.2.29 (2026-11-28) | Apache-2.0 |
-| 36 | [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB) | 47 | 23,227 | -1 | 14 | 42 | 152 | 331 | 3,232 | 3 | 26 | 68 | 2026-11-27 | v2.10.10-lts (2026-11-23) | GPL-3.0 |
-| 37 | [Zipstack/unstract](https://github.com/Zipstack/unstract) | 46 | 7,487 | 4 | 10 | 24 | 134 | 221 | 763 | 3 | 29 | 43 | 2026-11-27 | v0.204.0 (2026-11-10) | AGPL-3.0 |
-| 38 | [nageoffer/ragent](https://github.com/nageoffer/ragent) | 44 | 4,515 | 1 | 6 | 24 | 114 | 348 | 931 | 4 | 40 | 89 | 2026-11-29 | 1.1.0 (2026-08-11) | Apache-2.0 |
-| 39 | [mindsdb/mindshub](https://github.com/mindsdb/mindshub) | 44 | 39,901 | 6 | 9 | 35 | 70 | 119 | 6,231 | 2 | -3 | -15 | 2026-11-25 | v26.1.0 (2026-04-23) | MIT |
-| 40 | [elizaOS/eliza](https://github.com/elizaOS/eliza) | 44 | 19,930 | 2 | 9 | 17 | 205 | 411 | 5,908 | 5 | 62 | 136 | 2026-11-29 | v2.0.5 (2026-11-11) | MIT |
-| 41 | [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) | 43 | 4,948 | 3 | 9 | 22 | 74 | 151 | 730 | -2 | 8 | 44 | 2026-11-29 | v0.131.2 (2026-11-28) | Other |
-| 42 | [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) | 41 | 6,529 | 4 | 7 | 16 | 114 | 241 | 147 | 5 | 25 | 46 | 2026-11-28 | v2.3.0 (2026-07-25) | MIT |
-| 43 | [Cinnamon/kotaemon](https://github.com/Cinnamon/kotaemon) | 38 | 25,941 | 1 | 5 | 17 | 104 | 152 | 2,170 | 3 | 4 | 13 | 2026-07-14 | v0.12.0 (2026-05-31) | Apache-2.0 |
-| 44 | [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 36 | 20,340 | 1 | 1 | 20 | 123 | 272 | 3,025 | 10 | 27 | 79 | 2026-11-27 | v0.8.3 (2026-11-17) | MIT |
-| 45 | [memohai/Memoh](https://github.com/felinics/Memoh) | 35 | 2,834 | 1 | 6 | 9 | 66 | 237 | 268 | 1 | 6 | 16 | 2026-11-29 | v1.0.2 (2026-11-08) | AGPL-3.0 |
-| 46 | [arc53/DocsGPT](https://github.com/arc53/DocsGPT) | 34 | 18,391 | -1 | 9 | 16 | 43 | 94 | 2,269 | 11 | 36 | 108 | 2026-11-28 | 1.2.0 (2026-11-24) | MIT |
-| 47 | [archestra-ai/archestra](https://github.com/archestra-ai/archestra) | 34 | 4,465 | 1 | 4 | 14 | 46 | 148 | 1,236 | -4 | 9 | 22 | 2026-11-29 | platform-v1.4.40 (2026-11-26) | Other |
-| 48 | [opensquilla/opensquilla](https://github.com/TokenRhythm/opensquilla) | 34 | 7,170 | 2 | 5 | 10 | 77 | 102 | 598 | 2 | 13 | 22 | 2026-11-26 | v0.5.8 (2026-11-06) | Apache-2.0 |
-| 49 | [OpenCoworkAI/open-cowork](https://github.com/OpenCoworkAI/open-cowork) | 33 | 2,291 | 4 | 5 | 8 | 52 | 113 | 327 | -2 | 4 | 19 | 2026-10-20 | v3.3.1 (2026-05-23) | MIT |
-| 50 | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 30 | 21,831 | -1 | 5 | 8 | 53 | 173 | 3,143 | 3 | 10 | 19 | 2026-07-29 | v0.5.1 (2026-02-05) | Apache-2.0 |
-| 51 | [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | 28 | 55,601 | -3 | -2 | 17 | 64 | 110 | 25,102 | -4 | 15 | 51 | 2026-08-13 | flowise@3.1.4 (2026-07-29) | Other |
-| 52 | [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | 27 | 39,598 | 1 | 3 | -7 | 155 | 432 | 4,067 | 11 | 69 | 104 | 2026-10-09 | v0.3.1 (2026-10-08) | Apache-2.0 |
-| 53 | [MiroMindAI/MiroThinker](https://github.com/MiroMindAI/MiroThinker) | 27 | 8,462 | 0 | 5 | 8 | 32 | 31 | 650 | 2 | 2 | 1 | 2026-11-29 | - | Apache-2.0 |
-| 54 | [memovai/mimiclaw](https://github.com/memovai/mimiclaw) | 26 | 5,847 | -3 | 3 | 8 | 34 | 76 | 896 | 2 | 3 | 3 | 2026-10-04 | v0.1.1 (2026-03-17) | MIT |
-| 55 | [the-open-agent/openagent](https://github.com/the-open-agent/openagent) | 25 | 5,759 | 3 | 4 | 4 | 33 | 89 | 674 | 0 | 1 | 12 | 2026-11-06 | v2.89.2 (2026-09-01) | Apache-2.0 |
-| 56 | [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui) | 25 | 10,128 | 0 | 2 | 10 | 21 | 38 | 1,019 | 4 | 4 | 4 | 2026-11-16 | v0.2.1 (2026-05-21) | MIT |
-| 57 | [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 24 | 6,413 | -1 | 5 | 5 | 30 | 57 | 797 | 11 | 28 | 52 | 2026-11-28 | v1.1.4 (2026-11-12) | Apache-2.0 |
-| 58 | [proma-ai/Proma](https://github.com/proma-ai/Proma) | 19 | 2,248 | 1 | 1 | 4 | 15 | 38 | 316 | 0 | 10 | 20 | 2026-09-26 | v0.19.58 (2026-09-25) | AGPL-3.0 |
-| 59 | [volcengine/MineContext](https://github.com/volcengine/MineContext) | 19 | 5,559 | 0 | 0 | 7 | 16 | 26 | 417 | 1 | 4 | 2 | 2026-05-07 | v0.1.8 (2026-01-28) | Apache-2.0 |
-| 60 | [AIPexStudio/AIPex](https://github.com/AIPexStudio/AIPex) | 14 | 1,286 | 1 | 1 | 1 | 12 | 32 | 139 | 0 | 2 | 7 | 2026-08-26 | v0.1.0 (2026-03-11) | MIT |
-| 61 | [TurixAI/TuriX-CUA](https://github.com/TurixAI/TuriX-CUA) | 12 | 3,179 | 1 | 2 | 0 | 3 | 11 | 331 | 0 | 0 | 2 | 2026-09-14 | v0.4 (2026-03-06) | MIT |
-| 62 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 12 | 38,713 | 1 | -4 | 1 | -3 | 49 | 6,244 | -3 | -10 | -17 | 2025-11-10 | v0.3.1 (2024-07-12) | Apache-2.0 |
-| 63 | [AI-QL/tuui](https://github.com/AI-QL/tuui) | 11 | 1,162 | 0 | 1 | 1 | 3 | 8 | 109 | 0 | 1 | 1 | 2026-05-14 | v1.5.1 (2026-05-14) | Apache-2.0 |
-| 64 | [GaiaNet-AI/gaianet-node](https://github.com/GaiaNet-AI/gaianet-node) | 5 | 5,006 | 0 | 0 | -2 | -9 | -14 | 324 | 0 | -1 | -3 | 2025-10-13 | 0.5.4 (2025-08-11) | GPL-3.0 |
-| 65 | [crestalnetwork/intentkit](https://github.com/crestalnetwork/intentkit) | 4 | 6,513 | -1 | -1 | -3 | -11 | -1 | 714 | -2 | 2 | 2 | 2026-09-16 | v2.6.3 (2026-06-14) | MIT |
+| 1 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 97 | 64,399 | 305 | 837 | 2,678 | 12,450 | 23,808 | 7,761 | 321 | 1,393 | 2,628 | 2026-11-30 | v1.7.4 (2026-11-20) | Apache-2.0 |
+| 2 | [nexu-io/html-anything](https://github.com/nexu-io/openmotion) | 95 | 17,691 | 364 | 871 | 2,193 | 8,357 | 8,707 | 1,775 | 238 | 883 | 905 | 2026-11-30 | v0.2.1 (2026-11-21) | Apache-2.0 |
+| 3 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 94 | 158,112 | 233 | 573 | 1,609 | 7,646 | 18,904 | 10,331 | 108 | 444 | 941 | 2026-11-30 | v4.0.45 (2026-11-29) | MIT |
+| 4 | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | 92 | 87,153 | 116 | 289 | 790 | 4,237 | 11,658 | 13,199 | 125 | 659 | 1,586 | 2026-10-16 | v0.1.2 (2026-03-07) | AGPL-3.0 |
+| 5 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 88 | 212,528 | 118 | 155 | 654 | 3,366 | 6,126 | 61,703 | 67 | 375 | 741 | 2026-11-30 | n8n@2.49.8 (2026-11-27) | Other |
+| 6 | [langgenius/dify](https://github.com/langgenius/dify) | 85 | 162,135 | 55 | 149 | 421 | 2,090 | 4,506 | 25,596 | 55 | 304 | 731 | 2026-11-30 | 1.20.0 (2026-11-18) | Other |
+| 7 | [Untrivial-ai/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 84 | 15,308 | 42 | 104 | 276 | 1,369 | 2,724 | 2,099 | 31 | 202 | 359 | 2026-11-30 | v0.15.8 (2026-11-29) | Apache-2.0 |
+| 8 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 82 | 85,977 | 52 | 111 | 340 | 1,234 | 2,688 | 12,146 | 70 | 258 | 589 | 2026-11-30 | v2.2.0 (2026-11-04) | MIT |
+| 9 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | 82 | 86,281 | 42 | 85 | 260 | 2,659 | 3,346 | 16,374 | 22 | 353 | 422 | 2026-11-30 | v2.3.6 (2026-11-24) | Other |
+| 10 | [danny-avila/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 81 | 47,670 | 40 | 94 | 237 | 1,146 | 2,504 | 9,838 | 52 | 276 | 583 | 2026-11-30 | - | MIT |
+| 11 | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 81 | 38,332 | 36 | 88 | 216 | 1,289 | 2,937 | 3,327 | 22 | 88 | 181 | 2026-11-30 | v2.3.0.post1 (2026-11-18) | Apache-2.0 |
+| 12 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 79 | 68,776 | 33 | 88 | 255 | 1,002 | 2,134 | 7,780 | 44 | 151 | 345 | 2026-11-24 | v1.20.0 (2026-11-17) | MIT |
+| 13 | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 76 | 53,983 | 27 | 60 | 215 | 872 | 1,687 | 5,295 | 39 | 149 | 265 | 2026-11-30 | v2.2.5 (2026-11-28) | AGPL-3.0 |
+| 14 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 76 | 19,696 | 40 | 71 | 150 | 929 | 1,315 | 2,821 | 18 | 162 | 219 | 2026-11-25 | v0.3.1 (2026-10-05) | MIT |
+| 15 | [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 71 | 34,582 | 10 | 50 | 136 | 642 | 1,320 | 3,624 | 18 | 87 | 157 | 2026-11-05 | v2.2.2 (2026-09-09) | Apache-2.0 |
+| 16 | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 71 | 30,999 | 22 | 52 | 128 | 607 | 1,149 | 4,286 | 32 | 127 | 216 | 2026-11-28 | v3.8.0 (2026-11-09) | Apache-2.0 |
+| 17 | [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) | 71 | 15,649 | 36 | 68 | 120 | 409 | 847 | 8,620 | 6 | 12 | 24 | 2026-11-30 | v0.9.2 (2026-11-29) | Other |
+| 18 | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 69 | 50,625 | 18 | 51 | 117 | 543 | 1,276 | 4,664 | 31 | 104 | 182 | 2026-11-30 | v5.1.0 (2026-11-29) | MIT |
+| 19 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | 68 | 25,797 | 20 | 46 | 114 | 496 | 973 | 4,554 | 55 | 137 | 273 | 2026-11-30 | 0.94.0 (2026-11-25) | Other |
+| 20 | [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew) | 67 | 5,142 | 14 | 36 | 97 | 465 | 911 | 1,121 | 34 | 207 | 398 | 2026-11-30 | v0.13.1 (2026-11-22) | Apache-2.0 |
+| 21 | [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) | 67 | 11,608 | 18 | 24 | 108 | 471 | 1,226 | 1,957 | 25 | 124 | 298 | 2026-11-30 | v0.23.0 (2026-11-19) | Apache-2.0 |
+| 22 | [trycompai/crm](https://github.com/trycompai/crm) | 65 | 12,322 | 12 | 24 | 77 | 546 | 1,336 | 1,840 | 13 | 96 | 282 | 2026-11-01 | v1.16.0 (2026-10-22) | MIT |
+| 23 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 65 | 48,142 | 15 | 38 | 98 | 437 | 949 | 10,454 | 6 | 38 | 80 | 2026-11-30 | 2.3.0 (2026-11-26) | MIT |
+| 24 | [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 64 | 38,364 | 12 | 34 | 72 | 496 | 1,417 | 4,320 | 1 | 107 | 219 | 2026-09-01 | v1.12.2 (2026-04-10) | MIT |
+| 25 | [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | 63 | 33,600 | 3 | 26 | 92 | 487 | 1,298 | 4,790 | 20 | 113 | 273 | 2026-11-30 | v5.1.3 (2026-11-16) | Other |
+| 26 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 61 | 38,291 | 10 | 26 | 78 | 379 | 741 | 2,570 | 9 | 41 | 72 | 2026-08-02 | 2.0.0-beta.28 (2026-03-26) | AGPL-3.0 |
+| 27 | [eigent-ai/eigent](https://github.com/eigent-ai/eigent) | 60 | 15,937 | 18 | 35 | 68 | 237 | 486 | 1,898 | 4 | 14 | 58 | 2026-11-29 | v1.0.8 (2026-11-17) | Apache-2.0 |
+| 28 | [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser) | 60 | 14,437 | 10 | 35 | 66 | 229 | 582 | 1,555 | 11 | 43 | 88 | 2026-11-23 | v0.3.0 (2026-10-15) | Apache-2.0 |
+| 29 | [ModelEngine-Group/nexent](https://github.com/ModelEngine-Group/nexent) | 59 | 6,306 | 12 | 33 | 61 | 211 | 406 | 797 | 10 | 31 | 62 | 2026-11-30 | v2.8.5 (2026-11-13) | MIT |
+| 30 | [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) | 59 | 9,694 | 6 | 17 | 73 | 243 | 545 | 964 | 18 | 74 | 129 | 2026-11-30 | v2.0.5 (2026-11-28) | MIT |
+| 31 | [dataelement/bisheng](https://github.com/dataelement/bisheng) | 58 | 12,461 | 6 | 19 | 61 | 363 | 443 | 2,064 | 9 | 73 | 90 | 2026-11-30 | v3.0.2 (2026-11-17) | Apache-2.0 |
+| 32 | [simstudioai/sim](https://github.com/simstudioai/sim) | 55 | 30,242 | 8 | 20 | 55 | 294 | 481 | 3,923 | 5 | 52 | 70 | 2026-11-30 | v0.9.70 (2026-11-29) | Apache-2.0 |
+| 33 | [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 53 | 16,850 | 6 | 19 | 47 | 183 | 404 | 1,554 | 14 | 31 | 77 | 2026-11-30 | v4.8.10 (2026-11-23) | Apache-2.0 |
+| 34 | [666ghj/BettaFish](https://github.com/666ghj/BettaFish) | 52 | 42,809 | 10 | 18 | 40 | 253 | 484 | 7,640 | -10 | 31 | 23 | 2026-10-16 | v3.0.0 (2025-12-23) | GPL-2.0 |
+| 35 | [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB) | 50 | 23,233 | 6 | 13 | 44 | 153 | 333 | 3,235 | 5 | 28 | 70 | 2026-11-30 | v2.10.10-lts (2026-11-23) | GPL-3.0 |
+| 36 | [elizaOS/eliza](https://github.com/elizaOS/eliza) | 45 | 19,935 | 5 | 8 | 24 | 194 | 409 | 5,907 | 4 | 52 | 137 | 2026-11-30 | v2.0.5 (2026-11-11) | MIT |
+| 37 | [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 44 | 20,347 | 7 | 8 | 25 | 122 | 274 | 3,026 | 6 | 28 | 80 | 2026-11-29 | v0.8.3 (2026-11-17) | MIT |
+| 38 | [nageoffer/ragent](https://github.com/nageoffer/ragent) | 43 | 4,518 | 3 | 3 | 25 | 114 | 344 | 934 | 6 | 41 | 91 | 2026-11-29 | 1.1.0 (2026-08-11) | Apache-2.0 |
+| 39 | [Zipstack/unstract](https://github.com/Zipstack/unstract) | 42 | 7,488 | 1 | 7 | 23 | 121 | 222 | 763 | 3 | 28 | 43 | 2026-11-30 | v0.204.0 (2026-11-10) | AGPL-3.0 |
+| 40 | [iflytek/skillhub](https://github.com/iflytek/skillhub) | 42 | 5,506 | 1 | 1 | 33 | 163 | 310 | 825 | 0 | 10 | -21 | 2026-11-30 | v0.2.29 (2026-11-28) | Apache-2.0 |
+| 41 | [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) | 42 | 4,950 | 2 | 8 | 22 | 72 | 151 | 730 | -1 | 7 | 44 | 2026-11-30 | v0.131.3 (2026-11-29) | Other |
+| 42 | [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) | 42 | 6,532 | 3 | 9 | 17 | 113 | 243 | 147 | 5 | 24 | 45 | 2026-11-28 | v2.3.0 (2026-07-25) | MIT |
+| 43 | [mindsdb/mindshub](https://github.com/mindsdb/mindshub) | 37 | 39,901 | 0 | 5 | 23 | 66 | 119 | 6,229 | 1 | -5 | -16 | 2026-11-25 | v26.1.0 (2026-04-23) | MIT |
+| 44 | [memohai/Memoh](https://github.com/felinics/Memoh) | 37 | 2,835 | 1 | 6 | 11 | 65 | 220 | 269 | 1 | 8 | 15 | 2026-11-29 | v1.0.2 (2026-11-08) | AGPL-3.0 |
+| 45 | [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | 36 | 55,605 | 4 | 4 | 16 | 68 | 117 | 25,099 | -2 | 6 | 44 | 2026-08-13 | flowise@3.1.4 (2026-07-29) | Other |
+| 46 | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 36 | 21,837 | 6 | 10 | 11 | 51 | 175 | 3,145 | 6 | 10 | 20 | 2026-07-29 | v0.5.1 (2026-02-05) | Apache-2.0 |
+| 47 | [Cinnamon/kotaemon](https://github.com/Cinnamon/kotaemon) | 34 | 25,942 | 1 | 2 | 15 | 101 | 149 | 2,172 | 5 | 6 | 15 | 2026-07-14 | v0.12.0 (2026-05-31) | Apache-2.0 |
+| 48 | [OpenCoworkAI/open-cowork](https://github.com/OpenCoworkAI/open-cowork) | 32 | 2,292 | 1 | 5 | 8 | 50 | 113 | 327 | -2 | 4 | 18 | 2026-10-20 | v3.3.1 (2026-05-23) | MIT |
+| 49 | [opensquilla/opensquilla](https://github.com/TokenRhythm/opensquilla) | 32 | 7,171 | 1 | 4 | 9 | 73 | 102 | 598 | 2 | 12 | 22 | 2026-11-29 | v0.5.8 (2026-11-06) | Apache-2.0 |
+| 50 | [arc53/DocsGPT](https://github.com/arc53/DocsGPT) | 29 | 18,389 | -2 | 3 | 13 | 39 | 94 | 2,270 | 12 | 36 | 106 | 2026-11-30 | 1.2.0 (2026-11-24) | MIT |
+| 51 | [archestra-ai/archestra](https://github.com/archestra-ai/archestra) | 29 | 4,465 | 0 | 1 | 11 | 45 | 132 | 1,237 | -4 | 8 | 23 | 2026-11-30 | platform-v1.4.40 (2026-11-26) | Other |
+| 52 | [the-open-agent/openagent](https://github.com/the-open-agent/openagent) | 29 | 5,760 | 1 | 7 | 7 | 32 | 83 | 675 | 1 | 2 | 12 | 2026-11-06 | v2.89.2 (2026-09-01) | Apache-2.0 |
+| 53 | [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 28 | 6,415 | 2 | 6 | 7 | 32 | 58 | 798 | 12 | 29 | 53 | 2026-11-30 | v1.1.4 (2026-11-12) | Apache-2.0 |
+| 54 | [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui) | 27 | 10,129 | 1 | 3 | 11 | 20 | 39 | 1,019 | 4 | 4 | 3 | 2026-11-16 | v0.2.1 (2026-05-21) | MIT |
+| 55 | [MiroMindAI/MiroThinker](https://github.com/MiroMindAI/MiroThinker) | 27 | 8,464 | 2 | 2 | 10 | 34 | 30 | 651 | 3 | 3 | 2 | 2026-11-30 | - | Apache-2.0 |
+| 56 | [proma-ai/Proma](https://github.com/proma-ai/Proma) | 23 | 2,250 | 2 | 3 | 4 | 17 | 39 | 316 | 0 | 10 | 20 | 2026-09-26 | v0.19.58 (2026-09-25) | AGPL-3.0 |
+| 57 | [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | 23 | 39,595 | -3 | 1 | -3 | 125 | 421 | 4,066 | 7 | 63 | 103 | 2026-10-09 | v0.3.1 (2026-10-08) | Apache-2.0 |
+| 58 | [memovai/mimiclaw](https://github.com/memovai/mimiclaw) | 21 | 5,847 | 0 | 0 | 7 | 32 | 74 | 897 | 2 | 3 | 4 | 2026-10-04 | v0.1.1 (2026-03-17) | MIT |
+| 59 | [volcengine/MineContext](https://github.com/volcengine/MineContext) | 21 | 5,560 | 1 | 1 | 7 | 17 | 26 | 417 | 1 | 4 | 2 | 2026-05-07 | v0.1.8 (2026-01-28) | Apache-2.0 |
+| 60 | [AIPexStudio/AIPex](https://github.com/AIPexStudio/AIPex) | 20 | 1,287 | 1 | 2 | 3 | 12 | 33 | 139 | 0 | 2 | 7 | 2026-08-26 | v0.1.0 (2026-03-11) | MIT |
+| 61 | [AI-QL/tuui](https://github.com/AI-QL/tuui) | 10 | 1,162 | 0 | 0 | 1 | 3 | 8 | 109 | 0 | 1 | 1 | 2026-05-14 | v1.5.1 (2026-05-14) | Apache-2.0 |
+| 62 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 8 | 38,711 | -2 | -1 | -3 | -4 | 44 | 6,245 | 0 | -11 | -14 | 2025-11-10 | v0.3.1 (2024-07-12) | Apache-2.0 |
+| 63 | [TurixAI/TuriX-CUA](https://github.com/TurixAI/TuriX-CUA) | 7 | 3,178 | -1 | 0 | 0 | 2 | 8 | 331 | 0 | 0 | 1 | 2026-09-14 | v0.4 (2026-03-06) | MIT |
+| 64 | [GaiaNet-AI/gaianet-node](https://github.com/GaiaNet-AI/gaianet-node) | 7 | 5,006 | 0 | 1 | -2 | -9 | -14 | 324 | 0 | -1 | -3 | 2025-10-13 | 0.5.4 (2025-08-11) | GPL-3.0 |
+| 65 | [crestalnetwork/intentkit](https://github.com/crestalnetwork/intentkit) | 5 | 6,513 | 0 | -1 | -1 | -9 | -2 | 715 | -1 | 3 | 4 | 2026-09-16 | v2.6.3 (2026-06-14) | MIT |
 
 [Back to README](../README.md)
