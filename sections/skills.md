@@ -2,78 +2,80 @@
 
 Reusable skills, instructions, and workflow packages for AI agents.
 
-_🚀 Last updated from snapshot: `2026-12-06 07:28 UTC`._
+_🚀 Last updated from snapshot: `2026-12-08 10:59 UTC`._
 
 | Rank | Repository | Radar | Stars | Stars 1d | Stars 3d | Stars 7d | Stars 30d | Stars 60d | Forks | Forks 7d | Forks 30d | Forks 60d | Updated | Latest release | License |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
-| 1 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 99 | 67,460 | 466 | 2,306 | 4,825 | 18,487 | 37,756 | 3,772 | 314 | 1,179 | 2,252 | 2026-11-11 | - | MIT |
-| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 99 | 205,571 | 557 | 1,962 | 4,603 | 20,190 | 48,587 | 11,847 | 402 | 1,592 | 3,415 | 2026-11-22 | v5.3.3 (2026-10-29) | MIT |
-| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 99 | 35,620 | 192 | 2,584 | 7,997 | 30,170 | 30,836 | 3,528 | 668 | 2,692 | 2,809 | 2026-12-06 | v2.1 (2026-06-05) | MIT |
-| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 99 | 317,264 | 547 | 2,014 | 4,649 | 19,257 | 42,852 | 46,474 | 561 | 2,410 | 5,530 | 2026-12-01 | v2.2.3 (2026-10-01) | MIT |
-| 5 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 98 | 79,664 | 364 | 1,844 | 4,589 | 14,307 | 35,474 | 5,591 | 473 | 1,260 | 2,744 | 2026-12-05 | - | MIT |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 98 | 159,574 | 683 | 1,996 | 3,898 | 13,745 | 25,917 | 16,794 | 376 | 1,365 | 2,632 | 2026-12-06 | v2.15.0 (2026-08-13) | MIT |
-| 7 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 98 | 126,090 | 382 | 1,432 | 3,342 | 15,235 | 32,885 | 8,555 | 273 | 1,113 | 2,232 | 2026-12-04 | v2.5.1 (2026-11-07) | MIT |
-| 8 | [obra/superpowers](https://github.com/obra/superpowers) | 98 | 333,453 | 482 | 2,098 | 4,142 | 20,294 | 37,375 | 29,901 | 597 | 2,041 | 3,468 | 2026-11-28 | v7.0.2 (2026-11-03) | MIT |
-| 9 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 98 | 103,975 | 541 | 1,458 | 2,683 | 10,005 | 25,189 | 7,112 | 176 | 712 | 1,815 | 2026-12-06 | v3.3.4 (2026-12-01) | Apache-2.0 |
-| 10 | [anthropics/skills](https://github.com/anthropics/skills) | 97 | 204,866 | 372 | 1,251 | 2,831 | 17,009 | 24,917 | 24,018 | 376 | 1,857 | 2,738 | 2026-12-04 | - | - |
-| 11 | [blader/humanizer](https://github.com/blader/humanizer) | 97 | 77,451 | 284 | 1,181 | 2,699 | 12,098 | 22,997 | 6,112 | 235 | 944 | 1,793 | 2026-11-19 | v4.0.0 (2026-11-10) | MIT |
-| 12 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 96 | 122,929 | 205 | 837 | 1,843 | 9,361 | 20,749 | 12,780 | 191 | 910 | 2,074 | 2026-12-03 | 0.6.19 (2026-12-03) | MIT |
-| 13 | [kepano/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 95 | 56,537 | 252 | 700 | 1,812 | 5,682 | 7,316 | 3,986 | 92 | 391 | 488 | 2026-11-26 | 1.2.3 (2026-11-25) | MIT |
-| 14 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 94 | 108,210 | 129 | 536 | 1,298 | 9,914 | 22,188 | 11,402 | 164 | 1,105 | 2,592 | 2026-12-05 | v0.5.2 (2026-11-29) | BSD-3-Clause |
-| 15 | [nexu-io/html-anything](https://github.com/nexu-io/openmotion) | 94 | 18,910 | 122 | 562 | 1,583 | 9,477 | 9,893 | 1,881 | 148 | 977 | 1,011 | 2026-12-06 | v0.2.1 (2026-11-21) | Apache-2.0 |
-| 16 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 94 | 26,416 | 91 | 543 | 1,528 | 4,593 | 9,542 | 1,488 | 72 | 252 | 586 | 2026-12-06 | v2.2.1 (2026-11-16) | MIT |
-| 17 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 93 | 111,205 | 115 | 449 | 1,121 | 5,027 | 11,452 | 12,525 | 104 | 437 | 1,007 | 2026-12-06 | open-design-v0.27.3 (2026-12-02) | Apache-2.0 |
-| 18 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 92 | 59,694 | 95 | 370 | 827 | 3,457 | 11,879 | 5,209 | 69 | 257 | 893 | 2026-11-30 | v2.72.0 (2026-10-01) | MIT |
-| 19 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 92 | 28,900 | 93 | 315 | 797 | 4,331 | 9,315 | 2,617 | 92 | 485 | 905 | 2026-12-04 | v2.13.9 (2026-12-04) | Apache-2.0 |
-| 20 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 92 | 95,578 | 80 | 380 | 734 | 4,584 | 10,121 | 8,136 | 62 | 360 | 938 | 2026-11-25 | v2.9.8 (2026-11-15) | MIT |
-| 21 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 91 | 49,252 | 77 | 256 | 650 | 3,007 | 11,774 | 5,216 | 109 | 406 | 995 | 2026-12-06 | - | Apache-2.0 |
-| 22 | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 91 | 40,725 | 85 | 396 | 731 | 2,023 | 4,654 | 6,041 | 93 | 290 | 765 | 2026-12-05 | v0.6.2 (2026-11-26) | MIT |
-| 23 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | 90 | 13,650 | 82 | 368 | 650 | 2,550 | 6,139 | 546 | 30 | 118 | 267 | 2026-11-19 | - | MIT |
-| 24 | [google/skills](https://github.com/google/skills) | 89 | 25,638 | 41 | 165 | 439 | 3,132 | 4,642 | 2,117 | 27 | 222 | 376 | 2026-12-06 | - | Apache-2.0 |
-| 25 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 88 | 81,084 | 61 | 215 | 540 | 2,205 | 4,466 | 10,088 | 132 | 518 | 1,114 | 2026-09-18 | - | - |
-| 26 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 87 | 20,479 | 43 | 152 | 409 | 1,731 | 3,414 | 1,622 | 17 | 100 | 187 | 2026-12-02 | v0.4.28 (2026-09-28) | MIT |
-| 27 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 87 | 50,904 | 59 | 161 | 382 | 1,671 | 3,599 | 7,394 | 69 | 242 | 506 | 2026-12-06 | v21.10.0 (2026-12-05) | MIT |
-| 28 | [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 86 | 30,932 | 37 | 163 | 360 | 1,578 | 3,609 | 2,120 | 22 | 109 | 227 | 2026-10-30 | v1.1.0 (2026-05-15) | AGPL-3.0 |
-| 29 | [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | 86 | 16,304 | 45 | 153 | 321 | 1,999 | 3,545 | 1,828 | 31 | 172 | 296 | 2026-11-19 | motion-showreel-v0.2.1 (2026-11-19) | MIT |
-| 30 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 85 | 30,958 | 36 | 134 | 332 | 1,582 | 3,162 | 4,260 | 35 | 182 | 356 | 2026-12-05 | v2.14.20 (2026-12-03) | MIT |
-| 31 | [ibelick/ui-skills](https://github.com/ibelick/ui-skills) | 82 | 11,749 | 42 | 109 | 237 | 1,054 | 2,312 | 575 | 8 | 65 | 144 | 2026-12-05 | v0.2.3 (2026-06-22) | MIT |
-| 32 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 81 | 37,847 | 48 | 113 | 227 | 942 | 2,560 | 4,338 | 83 | 256 | 545 | 2026-11-29 | - | MIT |
-| 33 | [wshobson/agents](https://github.com/wshobson/agents) | 80 | 43,253 | 24 | 93 | 220 | 1,007 | 2,998 | 4,584 | 19 | 121 | 299 | 2026-12-02 | - | MIT |
-| 34 | [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) | 79 | 19,611 | 30 | 89 | 250 | 695 | 1,523 | 1,871 | 24 | 72 | 166 | 2026-12-02 | v0.2.0 (2026-07-02) | MIT |
-| 35 | [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 79 | 28,243 | 19 | 82 | 222 | 903 | 1,863 | 3,058 | 26 | 79 | 146 | 2026-11-20 | v2.5.2 (2026-06-18) | MIT |
-| 36 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | 78 | 41,866 | 24 | 72 | 210 | 1,009 | 2,116 | 5,506 | 50 | 205 | 439 | 2026-12-05 | - | MIT |
-| 37 | [kangarooking/cangjie-skill](https://github.com/kangarooking/cangjie-skill) | 78 | 13,578 | 16 | 64 | 158 | 1,327 | 2,586 | 1,607 | 17 | 167 | 329 | 2026-10-02 | v2.5.0 (2026-08-30) | MIT |
-| 38 | [agentskills/agentskills](https://github.com/agentskills/agentskills) | 77 | 27,905 | 23 | 74 | 175 | 912 | 1,956 | 2,124 | 27 | 126 | 174 | 2026-11-04 | - | Apache-2.0 |
-| 39 | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 77 | 28,555 | 19 | 90 | 174 | 830 | 1,746 | 2,925 | 17 | 56 | 84 | 2026-11-08 | v2.3.0 (2026-11-08) | MIT |
-| 40 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | 77 | 16,983 | 23 | 81 | 163 | 771 | 1,601 | 1,658 | 9 | 60 | 128 | 2026-12-03 | v3.1.0 (2026-12-03) | MIT |
-| 41 | [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | 77 | 36,434 | 13 | 62 | 177 | 932 | 2,425 | 3,444 | 12 | 85 | 194 | 2026-11-23 | - | MIT |
-| 42 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | 76 | 11,570 | 26 | 72 | 152 | 796 | 1,807 | 1,658 | 21 | 96 | 212 | 2026-12-02 | v3.0.0 (2026-12-01) | MIT |
-| 43 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 75 | 22,819 | 20 | 50 | 156 | 815 | 1,609 | 2,394 | 17 | 80 | 154 | 2026-11-18 | v1.3.1 (2026-11-18) | MIT |
-| 44 | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 75 | 15,042 | 20 | 60 | 146 | 740 | 1,727 | 1,036 | 9 | 43 | 96 | 2026-10-11 | v1.7.2 (2026-06-16) | MIT |
-| 45 | [trailofbits/skills](https://github.com/trailofbits/skills) | 74 | 8,664 | 9 | 48 | 179 | 630 | 1,264 | 760 | 19 | 78 | 127 | 2026-12-02 | - | CC-BY-SA-4.0 |
-| 46 | [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 73 | 33,790 | 15 | 54 | 137 | 707 | 2,155 | 2,323 | 16 | 66 | 167 | 2026-12-01 | v1.0.163 (2026-11-20) | Apache-2.0 |
-| 47 | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 72 | 11,137 | 12 | 43 | 153 | 529 | 1,176 | 764 | 10 | 36 | 64 | 2026-12-05 | v3.5.0 (2026-11-22) | MIT |
-| 48 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 69 | 48,248 | 16 | 68 | 121 | 438 | 992 | 10,459 | 7 | 42 | 83 | 2026-12-06 | 2.3.0 (2026-11-26) | MIT |
-| 49 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 67 | 28,377 | 11 | 40 | 101 | 463 | 1,066 | 2,346 | 6 | 33 | 77 | 2026-12-05 | v3.29.5 (2026-12-05) | MIT |
-| 50 | [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 65 | 54,124 | 11 | 36 | 84 | 553 | 1,147 | 5,090 | 11 | 20 | 42 | 2026-11-29 | - | MIT |
-| 51 | [dotnet/skills](https://github.com/dotnet/skills) | 64 | 6,465 | 13 | 28 | 69 | 628 | 897 | 522 | 12 | 67 | 95 | 2026-12-06 | v1.0.0 (2026-04-21) | MIT |
-| 52 | [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | 64 | 5,575 | 8 | 33 | 76 | 389 | 886 | 677 | 10 | 36 | 98 | 2026-12-05 | v0.21.0 (2026-12-05) | MIT |
-| 53 | [googleworkspace/cli](https://github.com/googleworkspace/cli) | 64 | 32,643 | 3 | 33 | 82 | 506 | 1,377 | 2,030 | 6 | 44 | 173 | 2026-12-05 | v0.22.5 (2026-03-31) | Apache-2.0 |
-| 54 | [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) | 62 | 20,498 | 16 | 34 | 71 | 365 | 868 | 2,709 | 9 | 32 | 99 | 2026-12-04 | v0.8.7 (2026-12-04) | MIT |
-| 55 | [rebelytics/one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) | 60 | 4,116 | 6 | 24 | 57 | 365 | 925 | 416 | 11 | 45 | 111 | 2026-12-04 | v3.14.0 (2026-12-04) | CC-BY-4.0 |
-| 56 | [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) | 60 | 17,524 | 10 | 27 | 65 | 310 | 738 | 1,818 | 17 | 72 | 170 | 2026-07-26 | - | - |
-| 57 | [jnMetaCode/superpowers-zh](https://github.com/jnMetaCode/superpowers-zh) | 55 | 8,676 | 4 | 23 | 47 | 190 | 411 | 804 | 3 | 19 | 33 | 2026-12-01 | v1.9.1 (2026-11-16) | MIT |
-| 58 | [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 53 | 3,004 | 2 | 24 | 38 | 182 | 281 | 303 | 6 | 25 | 39 | 2026-12-03 | v0.4.27 (2026-11-30) | MIT |
-| 59 | [iflytek/skillhub](https://github.com/iflytek/skillhub) | 51 | 5,536 | 4 | 18 | 31 | 165 | 382 | 829 | 6 | 13 | -6 | 2026-12-05 | v0.2.30 (2026-12-04) | Apache-2.0 |
-| 60 | [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 47 | 15,414 | 5 | 11 | 28 | 130 | 305 | 1,582 | 10 | 29 | 42 | 2026-11-27 | v3.11.0 (2026-11-27) | MIT |
-| 61 | [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) | 44 | 6,138 | 3 | 10 | 18 | 107 | 395 | 449 | 6 | 13 | 48 | 2026-12-04 | - | MIT |
-| 62 | [SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent) | 42 | 3,755 | 1 | 8 | 18 | 78 | 154 | 429 | 2 | 1 | 12 | 2026-11-30 | - | MIT |
-| 63 | [alibaba/nacos](https://github.com/alibaba/nacos) | 33 | 33,559 | 3 | 2 | 12 | 59 | 141 | 13,283 | -4 | 1 | -12 | 2026-12-06 | 3.3.1 (2026-11-27) | Apache-2.0 |
-| 64 | [tw93/Waza](https://github.com/tw93/Waza) | 33 | 7,674 | 0 | 1 | 8 | 153 | 518 | 439 | 0 | 7 | 24 | 2026-12-04 | v3.43.0 (2026-12-03) | MIT |
-| 65 | [antfu/skills](https://github.com/antfu/skills) | 30 | 6,116 | 0 | 0 | 11 | 73 | 173 | 343 | -1 | 1 | 9 | 2026-12-04 | - | MIT |
-| 66 | [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) | 23 | 6,767 | 2 | 3 | 1 | 45 | 113 | 446 | 1 | 7 | 12 | 2026-11-03 | v1.0.0 (2026-11-03) | MIT |
-| 67 | [activeloopai/hivemind](https://github.com/activeloopai/hivemind) | 18 | 1,665 | 1 | 0 | 2 | 19 | 43 | 112 | 0 | 2 | 0 | 2026-11-11 | v0.7.167 (2026-11-11) | Apache-2.0 |
-| 68 | [open-gitagent/opengap](https://github.com/open-gitagent/opengap) | 17 | 3,188 | -1 | -2 | -4 | 203 | 217 | 351 | -2 | -3 | -1 | 2026-07-02 | v0.5.0 (2026-07-02) | MIT |
-| 69 | [memodb-io/Acontext](https://github.com/memodb-io/Acontext) | 4 | 3,692 | 0 | -2 | -5 | -6 | -6 | 330 | -2 | -2 | -3 | 2026-10-24 | sdk-ts/v0.1.21 (2026-04-08) | Apache-2.0 |
+| 1 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 99 | 206,926 | 1,355 | 1,912 | 4,204 | 20,434 | 48,145 | 11,957 | 365 | 1,630 | 3,420 | 2026-11-22 | v5.3.3 (2026-10-29) | MIT |
+| 2 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 99 | 68,470 | 1,010 | 1,476 | 4,332 | 18,065 | 38,683 | 3,836 | 263 | 1,165 | 2,310 | 2026-11-11 | - | MIT |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 99 | 318,928 | 1,664 | 2,211 | 4,676 | 19,653 | 43,415 | 46,708 | 600 | 2,492 | 5,584 | 2026-12-07 | v2.2.3 (2026-10-01) | MIT |
+| 4 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 99 | 160,930 | 1,356 | 2,039 | 4,103 | 14,315 | 26,951 | 16,905 | 366 | 1,392 | 2,668 | 2026-12-08 | v2.15.0 (2026-08-13) | MIT |
+| 5 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 98 | 106,083 | 2,108 | 2,649 | 4,017 | 11,551 | 25,651 | 7,340 | 354 | 897 | 1,934 | 2026-12-08 | v3.3.5 (2026-12-06) | Apache-2.0 |
+| 6 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 98 | 80,606 | 942 | 1,306 | 3,662 | 14,892 | 33,838 | 5,558 | 196 | 1,204 | 2,584 | 2026-12-08 | - | MIT |
+| 7 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 98 | 36,548 | 928 | 1,120 | 5,360 | 31,061 | 31,735 | 3,455 | 285 | 2,617 | 2,728 | 2026-12-08 | v2.1 (2026-06-05) | MIT |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 98 | 126,984 | 894 | 1,276 | 2,974 | 15,253 | 33,095 | 8,621 | 232 | 1,110 | 2,244 | 2026-12-04 | v2.5.1 (2026-11-07) | MIT |
+| 9 | [obra/superpowers](https://github.com/obra/superpowers) | 98 | 334,723 | 1,270 | 1,752 | 3,259 | 20,518 | 38,080 | 29,905 | 343 | 1,944 | 3,411 | 2026-12-08 | v7.0.2 (2026-11-03) | MIT |
+| 10 | [anthropics/skills](https://github.com/anthropics/skills) | 97 | 205,713 | 847 | 1,219 | 2,613 | 16,793 | 25,678 | 24,102 | 329 | 1,834 | 2,785 | 2026-12-04 | - | - |
+| 11 | [blader/humanizer](https://github.com/blader/humanizer) | 97 | 78,211 | 760 | 1,044 | 2,443 | 12,158 | 23,213 | 6,175 | 218 | 955 | 1,824 | 2026-11-19 | v4.0.0 (2026-11-10) | MIT |
+| 12 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 96 | 123,441 | 512 | 717 | 1,649 | 9,500 | 19,970 | 12,836 | 165 | 929 | 2,006 | 2026-12-03 | 0.6.19 (2026-12-03) | MIT |
+| 13 | [kepano/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 95 | 57,271 | 734 | 986 | 1,743 | 6,300 | 7,961 | 4,022 | 83 | 423 | 522 | 2026-11-26 | 1.2.3 (2026-11-25) | MIT |
+| 14 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 94 | 108,487 | 277 | 406 | 1,050 | 9,068 | 22,069 | 11,430 | 125 | 1,021 | 2,571 | 2026-12-07 | v0.5.3 (2026-12-06) | BSD-3-Clause |
+| 15 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 94 | 26,766 | 350 | 441 | 1,213 | 4,717 | 9,776 | 1,507 | 60 | 257 | 603 | 2026-12-08 | v2.3.0 (2026-12-08) | MIT |
+| 16 | [nexu-io/html-anything](https://github.com/nexu-io/openmotion) | 93 | 19,152 | 242 | 364 | 1,068 | 9,695 | 10,109 | 1,906 | 102 | 1,002 | 1,032 | 2026-12-08 | v0.2.1 (2026-11-21) | Apache-2.0 |
+| 17 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 93 | 111,504 | 299 | 414 | 942 | 4,988 | 11,413 | 12,564 | 98 | 439 | 1,017 | 2026-12-08 | open-design-v0.27.3 (2026-12-02) | Apache-2.0 |
+| 18 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 92 | 59,936 | 242 | 337 | 762 | 3,516 | 11,851 | 5,222 | 65 | 256 | 890 | 2026-12-07 | v2.72.0 (2026-10-01) | MIT |
+| 19 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 92 | 95,863 | 285 | 365 | 787 | 4,559 | 10,165 | 8,150 | 54 | 354 | 946 | 2026-12-08 | v2.9.8 (2026-11-15) | MIT |
+| 20 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 92 | 29,152 | 252 | 345 | 753 | 4,332 | 9,419 | 2,651 | 97 | 489 | 927 | 2026-12-04 | v2.13.9 (2026-12-04) | Apache-2.0 |
+| 21 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 90 | 49,406 | 154 | 231 | 534 | 3,023 | 11,843 | 5,238 | 78 | 407 | 1,007 | 2026-12-08 | - | Apache-2.0 |
+| 22 | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 90 | 40,873 | 148 | 233 | 680 | 2,053 | 4,571 | 6,056 | 79 | 285 | 737 | 2026-12-08 | v0.6.2 (2026-11-26) | MIT |
+| 23 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | 89 | 13,793 | 143 | 225 | 635 | 2,237 | 6,188 | 555 | 24 | 105 | 271 | 2026-12-07 | - | MIT |
+| 24 | [google/skills](https://github.com/google/skills) | 88 | 25,788 | 150 | 191 | 412 | 2,279 | 4,720 | 2,131 | 32 | 166 | 375 | 2026-12-08 | - | Apache-2.0 |
+| 25 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 88 | 51,082 | 178 | 237 | 418 | 1,746 | 3,705 | 7,422 | 74 | 268 | 518 | 2026-12-07 | v21.12.0 (2026-12-07) | MIT |
+| 26 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 88 | 81,235 | 151 | 212 | 460 | 2,229 | 4,514 | 10,133 | 135 | 530 | 1,133 | 2026-09-18 | - | - |
+| 27 | [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 86 | 31,060 | 128 | 165 | 349 | 1,620 | 3,605 | 2,122 | 13 | 107 | 222 | 2026-10-30 | v1.1.0 (2026-05-15) | AGPL-3.0 |
+| 28 | [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | 86 | 16,422 | 118 | 163 | 332 | 1,785 | 3,645 | 1,841 | 32 | 152 | 307 | 2026-11-19 | motion-showreel-v0.2.1 (2026-11-19) | MIT |
+| 29 | [ibelick/ui-skills](https://github.com/ibelick/ui-skills) | 86 | 11,957 | 208 | 250 | 363 | 1,169 | 2,431 | 581 | 9 | 67 | 142 | 2026-12-07 | v0.2.3 (2026-06-22) | MIT |
+| 30 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 86 | 20,575 | 96 | 139 | 317 | 1,727 | 3,419 | 1,630 | 22 | 98 | 190 | 2026-12-02 | v0.4.28 (2026-09-28) | MIT |
+| 31 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 84 | 31,046 | 88 | 124 | 291 | 1,587 | 3,158 | 4,279 | 44 | 195 | 364 | 2026-12-05 | v2.14.20 (2026-12-03) | MIT |
+| 32 | [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) | 82 | 19,755 | 144 | 174 | 268 | 813 | 1,612 | 1,878 | 21 | 77 | 166 | 2026-12-02 | v0.2.0 (2026-07-02) | MIT |
+| 33 | [wshobson/agents](https://github.com/wshobson/agents) | 82 | 43,343 | 90 | 114 | 234 | 1,050 | 3,038 | 4,588 | 14 | 117 | 297 | 2026-12-07 | - | MIT |
+| 34 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 80 | 37,908 | 61 | 109 | 214 | 943 | 2,509 | 4,368 | 89 | 277 | 561 | 2026-12-07 | - | MIT |
+| 35 | [agentskills/agentskills](https://github.com/agentskills/agentskills) | 79 | 27,989 | 84 | 107 | 185 | 938 | 2,008 | 2,125 | 22 | 121 | 170 | 2026-11-04 | - | Apache-2.0 |
+| 36 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | 79 | 41,932 | 66 | 90 | 198 | 1,024 | 2,106 | 5,524 | 48 | 212 | 440 | 2026-12-08 | - | MIT |
+| 37 | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 78 | 28,618 | 63 | 82 | 181 | 859 | 1,774 | 2,927 | 17 | 55 | 83 | 2026-11-08 | v2.3.0 (2026-11-08) | MIT |
+| 38 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | 78 | 11,627 | 57 | 83 | 161 | 809 | 1,799 | 1,669 | 24 | 102 | 218 | 2026-12-02 | v3.0.0 (2026-12-01) | MIT |
+| 39 | [kangarooking/cangjie-skill](https://github.com/kangarooking/cangjie-skill) | 77 | 13,627 | 49 | 65 | 141 | 1,299 | 2,559 | 1,612 | 16 | 164 | 323 | 2026-10-02 | v2.5.0 (2026-08-30) | MIT |
+| 40 | [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 77 | 28,294 | 51 | 70 | 172 | 916 | 1,847 | 3,065 | 22 | 77 | 151 | 2026-11-20 | v2.5.2 (2026-06-18) | MIT |
+| 41 | [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | 76 | 36,490 | 56 | 69 | 159 | 927 | 2,372 | 3,448 | 12 | 78 | 192 | 2026-12-07 | - | MIT |
+| 42 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | 76 | 17,027 | 44 | 67 | 151 | 778 | 1,611 | 1,665 | 14 | 70 | 130 | 2026-12-06 | v3.1.0 (2026-12-03) | MIT |
+| 43 | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 75 | 15,093 | 51 | 71 | 135 | 748 | 1,722 | 1,039 | 7 | 44 | 96 | 2026-10-11 | v1.7.2 (2026-06-16) | MIT |
+| 44 | [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 74 | 33,843 | 53 | 68 | 129 | 716 | 2,111 | 2,324 | 11 | 63 | 164 | 2026-12-08 | v1.0.164 (2026-12-07) | Apache-2.0 |
+| 45 | [trailofbits/skills](https://github.com/trailofbits/skills) | 74 | 8,709 | 45 | 54 | 138 | 645 | 1,270 | 764 | 17 | 80 | 130 | 2026-12-02 | - | CC-BY-SA-4.0 |
+| 46 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 74 | 22,858 | 39 | 59 | 119 | 802 | 1,596 | 2,398 | 14 | 80 | 149 | 2026-11-18 | v1.3.1 (2026-11-18) | MIT |
+| 47 | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 72 | 11,182 | 45 | 57 | 108 | 555 | 1,169 | 769 | 8 | 40 | 66 | 2026-12-05 | v3.5.0 (2026-11-22) | MIT |
+| 48 | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | 71 | 29,674 | - | - | - | - | - | 1,314 | - | - | - | 2026-12-07 | v1.0.4 (2026-12-07) | Apache-2.0 |
+| 49 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 71 | 28,430 | 53 | 64 | 119 | 483 | 1,081 | 2,347 | 2 | 34 | 80 | 2026-12-07 | v3.30.0 (2026-12-06) | MIT |
+| 50 | [dotnet/skills](https://github.com/dotnet/skills) | 69 | 6,505 | 40 | 53 | 77 | 654 | 920 | 525 | 12 | 70 | 93 | 2026-12-08 | v1.0.0 (2026-04-21) | MIT |
+| 51 | [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 67 | 54,162 | 38 | 49 | 97 | 552 | 1,154 | 5,093 | 13 | 21 | 44 | 2026-11-29 | - | MIT |
+| 52 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 66 | 48,273 | 25 | 41 | 108 | 439 | 982 | 10,455 | -6 | 35 | 83 | 2026-12-08 | 2.3.0 (2026-11-26) | MIT |
+| 53 | [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | 66 | 5,608 | 33 | 41 | 79 | 392 | 908 | 677 | 6 | 36 | 97 | 2026-12-06 | v0.21.0 (2026-12-05) | MIT |
+| 54 | [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) | 63 | 20,523 | 25 | 41 | 73 | 361 | 865 | 2,708 | 6 | 27 | 92 | 2026-12-07 | v0.8.7 (2026-12-04) | MIT |
+| 55 | [googleworkspace/cli](https://github.com/googleworkspace/cli) | 63 | 32,668 | 25 | 28 | 75 | 495 | 1,389 | 2,033 | 8 | 47 | 173 | 2026-12-05 | v0.22.5 (2026-03-31) | Apache-2.0 |
+| 56 | [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) | 60 | 17,547 | 23 | 33 | 63 | 299 | 731 | 1,821 | 14 | 71 | 164 | 2026-07-26 | - | - |
+| 57 | [rebelytics/one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) | 59 | 4,131 | 15 | 21 | 51 | 343 | 915 | 419 | 6 | 40 | 110 | 2026-12-04 | v3.14.0 (2026-12-04) | CC-BY-4.0 |
+| 58 | [iflytek/skillhub](https://github.com/iflytek/skillhub) | 52 | 5,548 | 12 | 16 | 35 | 173 | 386 | 832 | 7 | 15 | -6 | 2026-12-08 | v0.2.30 (2026-12-04) | Apache-2.0 |
+| 59 | [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 52 | 3,014 | 10 | 12 | 41 | 182 | 285 | 302 | 3 | 23 | 36 | 2026-12-07 | v0.4.28 (2026-12-07) | MIT |
+| 60 | [tw93/Waza](https://github.com/tw93/Waza) | 51 | 7,697 | 23 | 23 | 26 | 165 | 512 | 440 | 0 | 8 | 25 | 2026-12-06 | v3.43.0 (2026-12-03) | MIT |
+| 61 | [jnMetaCode/superpowers-zh](https://github.com/jnMetaCode/superpowers-zh) | 51 | 8,684 | 8 | 12 | 37 | 190 | 404 | 804 | 1 | 18 | 34 | 2026-12-01 | v1.9.1 (2026-11-16) | MIT |
+| 62 | [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 47 | 15,425 | 11 | 16 | 26 | 133 | 307 | 1,582 | 4 | 29 | 42 | 2026-12-07 | v3.11.0 (2026-11-27) | MIT |
+| 63 | [antfu/skills](https://github.com/antfu/skills) | 43 | 6,129 | 13 | 13 | 18 | 78 | 179 | 343 | 0 | 1 | 7 | 2026-12-04 | - | MIT |
+| 64 | [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) | 42 | 6,142 | 4 | 7 | 18 | 98 | 395 | 449 | 5 | 13 | 48 | 2026-12-07 | - | MIT |
+| 65 | [SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent) | 39 | 3,759 | 4 | 5 | 18 | 75 | 148 | 431 | 3 | 5 | 14 | 2026-12-07 | - | MIT |
+| 66 | [alibaba/nacos](https://github.com/alibaba/nacos) | 36 | 33,565 | 6 | 9 | 11 | 64 | 144 | 13,282 | 0 | 1 | -12 | 2026-12-07 | 3.3.1 (2026-11-27) | Apache-2.0 |
+| 67 | [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) | 35 | 6,954 | - | - | - | - | - | 775 | - | - | - | 2026-12-05 | v2.4.8 (2026-11-23) | MIT |
+| 68 | [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) | 31 | 6,771 | 4 | 6 | 7 | 45 | 114 | 447 | 2 | 6 | 13 | 2026-11-03 | v1.0.0 (2026-11-03) | MIT |
+| 69 | [activeloopai/hivemind](https://github.com/activeloopai/hivemind) | 26 | 1,668 | 3 | 4 | 5 | 19 | 45 | 112 | 0 | 2 | 0 | 2026-11-11 | v0.7.167 (2026-11-11) | Apache-2.0 |
+| 70 | [open-gitagent/opengap](https://github.com/open-gitagent/opengap) | 22 | 3,190 | 2 | 1 | 0 | 205 | 218 | 351 | -1 | -3 | -1 | 2026-07-02 | v0.5.0 (2026-07-02) | MIT |
+| 71 | [memodb-io/Acontext](https://github.com/memodb-io/Acontext) | 2 | 3,690 | -2 | -2 | -5 | -9 | -5 | 330 | -1 | -2 | -3 | 2026-10-24 | sdk-ts/v0.1.21 (2026-04-08) | Apache-2.0 |
 
 [Back to README](../README.md)
