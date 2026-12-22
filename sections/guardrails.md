@@ -2,27 +2,27 @@
 
 Safety, validation, privacy, and security controls for LLM and agent applications.
 
-_🚀 Last updated from snapshot: `2026-12-21 05:32 UTC`._
+_🚀 Last updated from snapshot: `2026-12-22 06:45 UTC`._
 
 | Rank | Repository | Radar | Stars | Stars 1d | Stars 3d | Stars 7d | Stars 30d | Stars 60d | Forks | Forks 7d | Forks 30d | Forks 60d | Updated | Latest release | License |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
-| 1 | [usestrix/strix](https://github.com/usestrix/strix) | 94 | 81,397 | 165 | 488 | 1,003 | 4,550 | 10,540 | 9,546 | 159 | 808 | 1,688 | 2026-12-19 | v1.8.1 (2026-12-11) | Apache-2.0 |
-| 2 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 94 | 16,176 | 345 | 1,434 | 1,706 | 2,381 | 3,173 | 3,319 | 274 | 485 | 676 | 2026-08-03 | - | MIT |
-| 3 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 93 | 54,980 | 54 | 216 | 1,166 | 2,835 | 5,783 | 6,467 | -89 | 364 | 835 | 2026-12-18 | v3.7.0 (2026-12-02) | AGPL-3.0 |
-| 4 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 90 | 30,164 | 88 | 187 | 483 | 3,071 | 9,322 | 2,776 | 66 | 367 | 948 | 2026-12-18 | v2.14.0 (2026-12-15) | Apache-2.0 |
-| 5 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 88 | 11,099 | 588 | 615 | 669 | 978 | 1,463 | 1,739 | 126 | 238 | 347 | 2026-12-17 | v0.18.0 (2026-12-04) | Apache-2.0 |
-| 6 | [nolabs-ai/nono](https://github.com/nolabs-ai/nono) | 73 | 5,486 | 16 | 58 | 153 | 429 | 877 | 366 | 4 | 26 | 49 | 2026-12-16 | v0.84.0 (2026-12-16) | Apache-2.0 |
-| 7 | [openai/codex-security](https://github.com/openai/codex-security) | 72 | 14,822 | 19 | 31 | 99 | 592 | 3,658 | 1,213 | 24 | 92 | 335 | 2026-12-21 | npm-v0.14.1 (2026-12-16) | Apache-2.0 |
-| 8 | [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | 72 | 6,788 | 114 | 118 | 132 | 203 | 334 | 1,105 | -22 | -22 | 1 | 2026-12-20 | v4.1.0 (2026-06-09) | MIT |
-| 9 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 63 | 8,010 | 5 | 22 | 59 | 411 | 1,077 | 887 | 18 | 104 | 217 | 2026-12-11 | v4.6.14 (2026-12-10) | Apache-2.0 |
-| 10 | [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | 55 | 7,737 | 6 | 20 | 40 | 200 | 396 | 965 | 15 | 59 | 87 | 2026-12-18 | v0.25.0 (2026-11-19) | Other |
-| 11 | [verazuo/jailbreak_llms](https://github.com/verazuo/jailbreak_llms) | 44 | 3,952 | 4 | 17 | 18 | 55 | 98 | 359 | 7 | 14 | 19 | 2024-12-24 | - | MIT |
-| 12 | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | 40 | 2,086 | 3 | 8 | 15 | 38 | 62 | 352 | 8 | 38 | 57 | 2026-12-20 | 1.1.0 (2026-12-20) | Apache-2.0 |
-| 13 | [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | 39 | 7,704 | 2 | 5 | 15 | 73 | 152 | 767 | 6 | 20 | 38 | 2026-12-15 | v0.11.0 (2026-08-14) | Apache-2.0 |
-| 14 | [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | 37 | 4,534 | 3 | 5 | 14 | 48 | 90 | 824 | 10 | 29 | 43 | 2026-12-08 | - | Other |
-| 15 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 31 | 47,457 | -6 | -30 | -43 | 977 | 15,574 | 1,849 | 8 | 22 | 231 | 2026-12-18 | v4.4.0 (2026-11-20) | Apache-2.0 |
-| 16 | [cyberark/FuzzyAI](https://github.com/cyberark/FuzzyAI) | 26 | 1,651 | 0 | 3 | 3 | 40 | 64 | 227 | 0 | 4 | 9 | 2026-02-06 | - | Apache-2.0 |
-| 17 | [cvs-health/uqlm](https://github.com/cvs-health/uqlm) | 9 | 1,216 | 0 | 0 | 0 | 1 | 4 | 141 | 0 | 0 | 2 | 2026-12-18 | v0.6.9 (2026-12-18) | Apache-2.0 |
-| 18 | [GammaLabTechnologies/harmonist](https://github.com/GammaLabTechnologies/harmonist) | 4 | 2,091 | 0 | -1 | -3 | -9 | -164 | 192 | -1 | -3 | -18 | 2026-06-09 | v1.2.3 (2026-06-09) | MIT |
+| 1 | [usestrix/strix](https://github.com/usestrix/strix) | 94 | 81,597 | 200 | 542 | 1,014 | 4,648 | 10,371 | 9,576 | 169 | 815 | 1,653 | 2026-12-22 | v1.8.1 (2026-12-11) | Apache-2.0 |
+| 2 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 93 | 16,295 | 119 | 972 | 1,797 | 2,484 | 3,272 | 3,344 | 287 | 505 | 698 | 2026-08-03 | - | MIT |
+| 3 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 92 | 12,094 | 995 | 1,594 | 1,645 | 1,968 | 2,429 | 1,846 | 225 | 342 | 445 | 2026-12-22 | v0.18.0 (2026-12-04) | Apache-2.0 |
+| 4 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 91 | 55,063 | 83 | 205 | 655 | 2,894 | 5,846 | 6,478 | -184 | 370 | 847 | 2026-12-21 | v3.7.0 (2026-12-02) | AGPL-3.0 |
+| 5 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 91 | 30,291 | 127 | 270 | 506 | 3,082 | 9,275 | 2,790 | 74 | 371 | 944 | 2026-12-18 | v2.14.0 (2026-12-15) | Apache-2.0 |
+| 6 | [nolabs-ai/nono](https://github.com/nolabs-ai/nono) | 75 | 5,525 | 39 | 79 | 177 | 457 | 884 | 366 | 2 | 26 | 49 | 2026-12-21 | v0.84.0 (2026-12-16) | Apache-2.0 |
+| 7 | [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | 73 | 6,829 | 41 | 157 | 167 | 237 | 370 | 1,108 | 6 | -22 | 4 | 2026-12-21 | v4.1.0 (2026-06-09) | MIT |
+| 8 | [openai/codex-security](https://github.com/openai/codex-security) | 73 | 14,841 | 19 | 50 | 95 | 581 | 3,663 | 1,221 | 24 | 94 | 342 | 2026-12-22 | action-v0.15.1 (2026-12-21) | Apache-2.0 |
+| 9 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 63 | 8,018 | 8 | 21 | 54 | 411 | 1,002 | 889 | 14 | 104 | 217 | 2026-12-11 | v4.6.14 (2026-12-10) | Apache-2.0 |
+| 10 | [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | 56 | 7,746 | 9 | 20 | 43 | 202 | 395 | 967 | 15 | 61 | 89 | 2026-12-18 | v0.25.0 (2026-11-19) | Other |
+| 11 | [verazuo/jailbreak_llms](https://github.com/verazuo/jailbreak_llms) | 42 | 3,955 | 3 | 8 | 21 | 57 | 100 | 359 | 6 | 13 | 20 | 2024-12-24 | - | MIT |
+| 12 | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | 41 | 2,090 | 4 | 8 | 18 | 42 | 64 | 371 | 27 | 56 | 75 | 2026-12-21 | 1.1.0 (2026-12-20) | Apache-2.0 |
+| 13 | [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | 39 | 4,537 | 3 | 8 | 15 | 49 | 94 | 826 | 13 | 31 | 45 | 2026-12-08 | - | Other |
+| 14 | [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | 35 | 7,705 | 1 | 3 | 12 | 70 | 149 | 769 | 7 | 22 | 40 | 2026-12-15 | v0.11.0 (2026-08-14) | Apache-2.0 |
+| 15 | [cyberark/FuzzyAI](https://github.com/cyberark/FuzzyAI) | 31 | 1,653 | 2 | 3 | 6 | 42 | 65 | 228 | 1 | 5 | 10 | 2026-02-06 | - | Apache-2.0 |
+| 16 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 30 | 47,443 | -14 | -28 | -45 | 733 | 14,177 | 1,850 | 9 | 23 | 143 | 2026-12-21 | v4.4.0 (2026-11-20) | Apache-2.0 |
+| 17 | [cvs-health/uqlm](https://github.com/cvs-health/uqlm) | 14 | 1,217 | 1 | 1 | 1 | 2 | 5 | 141 | 0 | 0 | 2 | 2026-12-18 | v0.6.9 (2026-12-18) | Apache-2.0 |
+| 18 | [GammaLabTechnologies/harmonist](https://github.com/GammaLabTechnologies/harmonist) | 2 | 2,090 | -1 | -2 | -3 | -10 | -164 | 192 | -1 | -3 | -17 | 2026-06-09 | v1.2.3 (2026-06-09) | MIT |
 
 [Back to README](../README.md)
