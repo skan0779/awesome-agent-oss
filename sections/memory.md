@@ -2,52 +2,52 @@
 
 Short-term, long-term, and persistent memory systems for AI agents.
 
-_🚀 Last updated from snapshot: `2026-12-30 06:15 UTC`._
+_🚀 Last updated from snapshot: `2026-12-31 06:15 UTC`._
 
 | Rank | Repository | Radar | Stars | Stars 1d | Stars 3d | Stars 7d | Stars 30d | Stars 60d | Forks | Forks 7d | Forks 30d | Forks 60d | Updated | Latest release | License |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
-| 1 | [vectorize-io/hindsight](https://github.com/hindsightai/hindsight) | 96 | 77,146 | 202 | 498 | 1,214 | 12,960 | 20,424 | 9,331 | 40 | 1,903 | 2,509 | 2026-12-30 | v1.4.1 (2026-12-22) | MIT |
-| 2 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 91 | 124,592 | 118 | 335 | 705 | 3,869 | 18,011 | 11,050 | 130 | 547 | 1,670 | 2026-12-30 | v18.2.0 (2026-12-30) | Apache-2.0 |
-| 3 | [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | 87 | 19,303 | 54 | 220 | 441 | 1,544 | 2,061 | 5,028 | 290 | 927 | 1,272 | 2026-10-03 | v3.3.6 (2026-05-28) | Other |
-| 4 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 85 | 44,278 | 54 | 148 | 290 | 1,231 | 3,059 | 3,815 | 65 | 217 | 471 | 2026-12-30 | v0.6.0 (2026-12-24) | AGPL-3.0 |
-| 5 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | 84 | 71,155 | 37 | 133 | 297 | 1,499 | 3,026 | 8,539 | 49 | 245 | 460 | 2026-12-16 | ts-v3.3.1 (2026-09-25) | Apache-2.0 |
-| 6 | [getzep/graphiti](https://github.com/getzep/graphiti) | 80 | 34,046 | 33 | 93 | 229 | 849 | 1,669 | 3,549 | 37 | 124 | 226 | 2026-12-30 | mcp-v2.0.0 (2026-12-27) | Apache-2.0 |
-| 7 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 79 | 50,479 | 32 | 83 | 193 | 1,127 | 2,602 | 4,209 | 30 | 63 | 272 | 2026-12-27 | v0.13.0 (2026-12-09) | MIT |
-| 8 | [topoteretes/cognee](https://github.com/topoteretes/cognee) | 76 | 34,305 | 33 | 102 | 163 | 571 | 1,364 | 3,673 | 31 | 97 | 230 | 2026-12-28 | v1.6.21 (2026-12-28) | Apache-2.0 |
-| 9 | [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) | 73 | 31,192 | 19 | 56 | 132 | 510 | 1,153 | 2,808 | 23 | 72 | 157 | 2026-12-30 | v0.9.40 (2026-12-23) | Apache-2.0 |
-| 10 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | 72 | 17,401 | 17 | 54 | 111 | 557 | 1,390 | 1,691 | 8 | 41 | 112 | 2026-12-24 | v3.1.1 (2026-12-17) | MIT |
-| 11 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 71 | 48,594 | 21 | 67 | 128 | 452 | 889 | 10,527 | 38 | 73 | 111 | 2026-12-30 | 2.3.2 (2026-12-30) | MIT |
-| 12 | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 70 | 31,743 | 6 | 48 | 113 | 467 | 1,459 | 3,145 | 25 | 80 | 209 | 2026-12-30 | v2.0.4 (2026-11-19) | Other |
-| 13 | [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) | 68 | 32,378 | 23 | 56 | 79 | 470 | 903 | 2,852 | 4 | 63 | 90 | 2026-12-30 | server-v0.0.9 (2026-10-12) | MIT |
-| 14 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 65 | 61,190 | 6 | 38 | 91 | 429 | 1,021 | 7,728 | 27 | 53 | 104 | 2026-12-25 | v3.12.1 (2026-12-25) | MIT |
-| 15 | [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | 64 | 5,826 | 9 | 25 | 62 | 317 | 760 | 712 | 15 | 44 | 87 | 2026-12-29 | v0.24.2 (2026-12-29) | MIT |
-| 16 | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | 62 | 14,233 | 9 | 22 | 94 | 201 | 504 | 1,025 | 15 | 38 | 67 | 2026-12-29 | v1.8.0 (2026-11-25) | Apache-2.0 |
-| 17 | [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | 62 | 15,215 | 8 | 33 | 50 | 311 | 863 | 1,831 | 10 | 54 | 142 | 2026-12-30 | v0.8.0 (2026-12-08) | MIT |
-| 18 | [plastic-labs/honcho](https://github.com/plastic-labs/honcho) | 62 | 8,641 | 10 | 25 | 49 | 305 | 799 | 1,039 | 10 | 27 | 80 | 2026-12-29 | v3.9.0 (2026-12-21) | AGPL-3.0 |
-| 19 | [memvid/memvid](https://github.com/memvid/memvid) | 61 | 17,578 | 7 | 22 | 111 | 137 | 256 | 1,464 | 4 | 1 | -2 | 2026-07-14 | v2.0.140 (2026-05-27) | Apache-2.0 |
-| 20 | [dolthub/dolt](https://github.com/dolthub/dolt) | 59 | 25,240 | 10 | 29 | 54 | 221 | 460 | 963 | 15 | 33 | 56 | 2026-12-30 | v2.9.1 (2026-12-24) | Apache-2.0 |
-| 21 | [cortexkit/magic-context](https://github.com/cortexkit/magic-context) | 59 | 2,752 | 7 | 18 | 67 | 181 | 326 | 172 | 7 | 20 | 27 | 2026-12-30 | v0.49.182 (2026-12-29) | MIT |
-| 22 | [MemTensor/MemOS](https://github.com/MemTensor/MemOS) | 54 | 12,729 | 5 | 15 | 44 | 187 | 527 | 1,157 | 5 | 20 | 57 | 2026-12-30 | v2.0.36 (2026-11-09) | Apache-2.0 |
-| 23 | [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 54 | 3,134 | 7 | 19 | 32 | 165 | 322 | 342 | 16 | 44 | 64 | 2026-12-30 | v0.4.31 (2026-12-24) | MIT |
-| 24 | [agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe) | 50 | 3,977 | 4 | 16 | 30 | 104 | 250 | 388 | 11 | 31 | 53 | 2026-12-29 | v0.5.0 (2026-12-29) | Apache-2.0 |
-| 25 | [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind) | 42 | 5,639 | 3 | 4 | 22 | 67 | 177 | 625 | 3 | 5 | 14 | 2026-12-22 | v10.1.0 (2026-12-22) | MIT |
-| 26 | [SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent) | 41 | 3,818 | 3 | 8 | 13 | 80 | 151 | 441 | 2 | 14 | 15 | 2026-12-28 | - | MIT |
-| 27 | [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU) | 40 | 14,700 | 2 | 11 | 16 | 51 | 116 | 1,114 | 0 | 8 | 18 | 2026-12-29 | memu-cli-v0.10.0 (2026-12-25) | Other |
-| 28 | [HelixDB/helix-db](https://github.com/HelixDB/helix-db) | 39 | 6,415 | 2 | 5 | 14 | 88 | 160 | 415 | 2 | 14 | 22 | 2026-12-28 | v3.10.1 (2026-12-20) | Apache-2.0 |
-| 29 | [CaviraOSS/OpenMemory](https://github.com/CaviraOSS/LongMemory) | 33 | 4,662 | 2 | 6 | 6 | 61 | 106 | 525 | 5 | 11 | 12 | 2026-12-30 | V2.1.5 (2026-12-22) | Apache-2.0 |
-| 30 | [moorcheh-ai/memanto](https://github.com/moorcheh-ai/memanto) | 33 | 2,544 | 0 | 2 | 6 | 118 | 194 | 730 | -1 | -6 | -7 | 2026-12-18 | integrations/vapi/v0.2.0 (2026-12-17) | Apache-2.0 |
-| 31 | [langchain-ai/langmem](https://github.com/langchain-ai/langmem) | 32 | 1,835 | 0 | 3 | 8 | 41 | 99 | 224 | 5 | 12 | 22 | 2026-12-14 | - | MIT |
-| 32 | [memodb-io/memobase](https://github.com/memodb-io/memobase) | 32 | 2,992 | 1 | 6 | 8 | 25 | 50 | 239 | -1 | 2 | 2 | 2026-01-11 | - | Apache-2.0 |
-| 33 | [WujiangXu/A-mem](https://github.com/WujiangXu/A-mem) | 24 | 1,034 | 1 | 3 | 3 | 15 | 25 | 122 | 1 | 0 | 16 | 2026-10-28 | - | MIT |
-| 34 | [activeloopai/hivemind](https://github.com/activeloopai/hivemind) | 23 | 1,685 | 0 | 1 | 4 | 21 | 44 | 112 | 0 | 0 | 1 | 2026-12-16 | v0.7.176 (2026-12-16) | Apache-2.0 |
-| 35 | [aiming-lab/SimpleMem](https://github.com/aiming-lab/SimpleMem) | 23 | 3,899 | 1 | 2 | 4 | 16 | 41 | 420 | 1 | 3 | 11 | 2026-07-24 | v0.3.0 (2026-05-21) | MIT |
-| 36 | [zjunlp/LightMem](https://github.com/zjunlp/LightMem) | 18 | 1,242 | 0 | 1 | 2 | 12 | 35 | 119 | 1 | 0 | 3 | 2026-11-17 | - | MIT |
-| 37 | [MemMachine/MemMachine](https://github.com/MemMachine/MemMachine) | 16 | 3,102 | -1 | 0 | 3 | 6 | 24 | 245 | 4 | 18 | 20 | 2026-12-29 | v0.4.0 (2026-10-08) | Apache-2.0 |
-| 38 | [kayba-ai/agentic-context-engine](https://github.com/kayba-ai/agentic-context-engine) | 15 | 2,624 | 1 | 1 | 1 | 8 | 17 | 312 | -1 | 0 | -1 | 2026-09-24 | v0.13.0 (2026-09-23) | Apache-2.0 |
-| 39 | [kingjulio8238/Memary](https://github.com/kingjulio8238/Memary) | 12 | 2,670 | 0 | -2 | 2 | 5 | 7 | 207 | 0 | 0 | 1 | 2024-10-22 | v0.1.5 (2024-10-22) | MIT |
-| 40 | [BAI-LAB/MemoryOS](https://github.com/BAI-LAB/MemoryOS) | 12 | 1,638 | -1 | 1 | 0 | 9 | 22 | 181 | 3 | 6 | 13 | 2026-07-07 | V1.2 (2025-07-18) | Apache-2.0 |
-| 41 | [memodb-io/Acontext](https://github.com/memodb-io/Acontext) | 7 | 3,692 | -2 | 0 | 0 | -5 | -6 | 328 | -2 | -4 | -4 | 2026-10-24 | sdk-ts/v0.1.21 (2026-04-08) | Apache-2.0 |
-| 42 | [microsoft/Memora](https://github.com/microsoft/Memora) | 7 | 268 | -1 | -1 | 0 | -1 | 6 | 28 | 0 | 2 | 3 | 2026-06-16 | - | MIT |
-| 43 | [CortexReach/memory-lancedb-pro](https://github.com/CortexReach/memory-lancedb-pro) | 4 | 4,434 | 1 | -2 | -4 | -14 | -17 | 717 | -1 | -7 | -9 | 2026-12-15 | v1.1.0-beta.10 (2026-03-23) | - |
+| 1 | [vectorize-io/hindsight](https://github.com/hindsightai/hindsight) | 95 | 77,303 | 157 | 511 | 1,186 | 12,871 | 20,274 | 9,336 | 47 | 1,903 | 2,473 | 2026-12-30 | v1.4.1 (2026-12-22) | MIT |
+| 2 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 91 | 124,703 | 111 | 346 | 714 | 3,615 | 16,565 | 11,072 | 138 | 528 | 1,584 | 2026-12-31 | v18.4.0 (2026-12-31) | Apache-2.0 |
+| 3 | [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | 87 | 19,363 | 60 | 207 | 448 | 1,509 | 2,095 | 5,068 | 297 | 918 | 1,296 | 2026-10-03 | v3.3.6 (2026-05-28) | Other |
+| 4 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 85 | 44,320 | 42 | 156 | 284 | 1,218 | 3,058 | 3,822 | 67 | 210 | 473 | 2026-12-31 | v0.6.0 (2026-12-24) | AGPL-3.0 |
+| 5 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | 84 | 71,201 | 46 | 138 | 297 | 1,331 | 3,016 | 8,548 | 55 | 222 | 462 | 2026-12-30 | ts-v3.3.1 (2026-09-25) | Apache-2.0 |
+| 6 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 79 | 50,513 | 34 | 96 | 188 | 1,076 | 2,592 | 4,210 | 29 | 55 | 266 | 2026-12-27 | v0.13.0 (2026-12-09) | MIT |
+| 7 | [getzep/graphiti](https://github.com/getzep/graphiti) | 79 | 34,070 | 24 | 94 | 200 | 846 | 1,666 | 3,552 | 38 | 122 | 226 | 2026-12-31 | mcp-v2.0.0 (2026-12-27) | Apache-2.0 |
+| 8 | [topoteretes/cognee](https://github.com/topoteretes/cognee) | 77 | 34,340 | 35 | 103 | 181 | 560 | 1,369 | 3,677 | 36 | 92 | 231 | 2026-12-30 | v1.6.21 (2026-12-28) | Apache-2.0 |
+| 9 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | 73 | 17,419 | 18 | 56 | 118 | 543 | 1,381 | 1,690 | 6 | 39 | 105 | 2026-12-24 | v3.1.1 (2026-12-17) | MIT |
+| 10 | [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) | 72 | 31,208 | 16 | 54 | 132 | 495 | 1,155 | 2,808 | 20 | 66 | 155 | 2026-12-31 | v0.9.40 (2026-12-23) | Apache-2.0 |
+| 11 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 72 | 48,621 | 27 | 70 | 140 | 456 | 897 | 10,543 | 47 | 82 | 127 | 2026-12-31 | 2.3.2 (2026-12-30) | MIT |
+| 12 | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 71 | 31,759 | 16 | 45 | 118 | 460 | 1,445 | 3,147 | 27 | 74 | 206 | 2026-12-31 | v2.0.4 (2026-11-19) | Other |
+| 13 | [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) | 68 | 32,387 | 9 | 58 | 80 | 466 | 900 | 2,854 | 8 | 63 | 91 | 2026-12-31 | server-v0.0.9 (2026-10-12) | MIT |
+| 14 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 67 | 61,212 | 22 | 44 | 88 | 434 | 1,008 | 7,726 | 19 | 44 | 99 | 2026-12-31 | v3.12.1 (2026-12-25) | MIT |
+| 15 | [plastic-labs/honcho](https://github.com/plastic-labs/honcho) | 63 | 8,651 | 10 | 30 | 55 | 288 | 785 | 1,038 | 9 | 24 | 77 | 2026-12-30 | v3.9.0 (2026-12-21) | AGPL-3.0 |
+| 16 | [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | 61 | 5,830 | 4 | 19 | 58 | 301 | 746 | 714 | 15 | 43 | 83 | 2026-12-30 | v0.24.2 (2026-12-29) | MIT |
+| 17 | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | 61 | 14,242 | 9 | 20 | 80 | 206 | 499 | 1,030 | 16 | 42 | 70 | 2026-12-31 | v1.8.0 (2026-11-25) | Apache-2.0 |
+| 18 | [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | 60 | 15,219 | 4 | 23 | 50 | 303 | 857 | 1,834 | 12 | 57 | 142 | 2026-12-30 | v0.8.0 (2026-12-08) | MIT |
+| 19 | [cortexkit/magic-context](https://github.com/cortexkit/magic-context) | 60 | 2,758 | 6 | 21 | 69 | 182 | 309 | 172 | 7 | 19 | 26 | 2026-12-31 | v0.49.184 (2026-12-31) | MIT |
+| 20 | [memvid/memvid](https://github.com/memvid/memvid) | 59 | 17,583 | 5 | 15 | 114 | 141 | 255 | 1,465 | 6 | 2 | -2 | 2026-07-14 | v2.0.140 (2026-05-27) | Apache-2.0 |
+| 21 | [dolthub/dolt](https://github.com/dolthub/dolt) | 59 | 25,248 | 8 | 31 | 55 | 220 | 457 | 964 | 14 | 33 | 56 | 2026-12-30 | v2.9.1 (2026-12-24) | Apache-2.0 |
+| 22 | [MemTensor/MemOS](https://github.com/MemTensor/MemOS) | 55 | 12,736 | 7 | 20 | 42 | 183 | 525 | 1,159 | 9 | 21 | 59 | 2026-12-31 | v2.0.36 (2026-11-09) | Apache-2.0 |
+| 23 | [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 53 | 3,137 | 3 | 17 | 33 | 164 | 324 | 348 | 22 | 49 | 70 | 2026-12-30 | v0.4.31 (2026-12-24) | MIT |
+| 24 | [agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe) | 48 | 3,978 | 1 | 13 | 25 | 99 | 248 | 389 | 11 | 31 | 54 | 2026-12-29 | v0.5.0 (2026-12-29) | Apache-2.0 |
+| 25 | [HelixDB/helix-db](https://github.com/HelixDB/helix-db) | 43 | 6,420 | 5 | 8 | 16 | 89 | 159 | 416 | 3 | 15 | 23 | 2026-12-31 | v3.10.1 (2026-12-20) | Apache-2.0 |
+| 26 | [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind) | 40 | 5,640 | 1 | 5 | 14 | 68 | 174 | 624 | 2 | 4 | 15 | 2026-12-22 | v10.1.0 (2026-12-22) | MIT |
+| 27 | [SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent) | 38 | 3,818 | 0 | 3 | 13 | 77 | 150 | 441 | 0 | 13 | 16 | 2026-12-28 | - | MIT |
+| 28 | [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU) | 37 | 14,700 | 0 | 7 | 14 | 53 | 115 | 1,114 | 1 | 8 | 18 | 2026-12-30 | memu-cli-v0.11.0 (2026-12-30) | Other |
+| 29 | [langchain-ai/langmem](https://github.com/langchain-ai/langmem) | 37 | 1,838 | 3 | 4 | 10 | 43 | 98 | 226 | 7 | 14 | 24 | 2026-12-14 | - | MIT |
+| 30 | [moorcheh-ai/memanto](https://github.com/moorcheh-ai/memanto) | 36 | 2,546 | 2 | 3 | 6 | 118 | 196 | 730 | -1 | -6 | -7 | 2026-12-18 | integrations/vapi/v0.2.0 (2026-12-17) | Apache-2.0 |
+| 31 | [CaviraOSS/OpenMemory](https://github.com/CaviraOSS/LongMemory) | 35 | 4,664 | 2 | 5 | 8 | 60 | 107 | 526 | 6 | 12 | 13 | 2026-12-30 | V2.1.5 (2026-12-22) | Apache-2.0 |
+| 32 | [memodb-io/memobase](https://github.com/memodb-io/memobase) | 29 | 2,992 | 0 | 3 | 7 | 26 | 49 | 239 | -1 | 2 | 1 | 2026-01-11 | - | Apache-2.0 |
+| 33 | [activeloopai/hivemind](https://github.com/activeloopai/hivemind) | 25 | 1,686 | 1 | 1 | 4 | 23 | 46 | 112 | 0 | 0 | 2 | 2026-12-16 | v0.7.176 (2026-12-16) | Apache-2.0 |
+| 34 | [aiming-lab/SimpleMem](https://github.com/aiming-lab/SimpleMem) | 24 | 3,900 | 1 | 2 | 4 | 18 | 42 | 421 | 2 | 3 | 12 | 2026-07-24 | v0.3.0 (2026-05-21) | MIT |
+| 35 | [zjunlp/LightMem](https://github.com/zjunlp/LightMem) | 24 | 1,243 | 1 | 2 | 3 | 12 | 35 | 120 | 1 | 1 | 4 | 2026-11-17 | - | MIT |
+| 36 | [WujiangXu/A-mem](https://github.com/WujiangXu/A-mem) | 22 | 1,034 | 0 | 1 | 3 | 14 | 25 | 122 | 1 | 1 | 14 | 2026-10-28 | - | MIT |
+| 37 | [MemMachine/MemMachine](https://github.com/MemMachine/MemMachine) | 19 | 3,103 | 1 | 0 | 4 | 6 | 23 | 246 | 6 | 19 | 21 | 2026-12-31 | v0.4.0 (2026-10-08) | Apache-2.0 |
+| 38 | [BAI-LAB/MemoryOS](https://github.com/BAI-LAB/MemoryOS) | 18 | 1,639 | 1 | 0 | 2 | 10 | 23 | 182 | 4 | 7 | 14 | 2026-07-07 | V1.2 (2025-07-18) | Apache-2.0 |
+| 39 | [kayba-ai/agentic-context-engine](https://github.com/kayba-ai/agentic-context-engine) | 13 | 2,624 | 0 | 1 | 0 | 7 | 18 | 312 | 0 | 0 | -1 | 2026-09-24 | v0.13.0 (2026-09-23) | Apache-2.0 |
+| 40 | [kingjulio8238/Memary](https://github.com/kingjulio8238/Memary) | 13 | 2,670 | 0 | -3 | 2 | 6 | 7 | 207 | 0 | 0 | 1 | 2024-10-22 | v0.1.5 (2024-10-22) | MIT |
+| 41 | [memodb-io/Acontext](https://github.com/memodb-io/Acontext) | 8 | 3,692 | 0 | -1 | 0 | -3 | -6 | 329 | -1 | -2 | -3 | 2026-10-24 | sdk-ts/v0.1.21 (2026-04-08) | Apache-2.0 |
+| 42 | [microsoft/Memora](https://github.com/microsoft/Memora) | 8 | 268 | 0 | -1 | 0 | -1 | 6 | 28 | 0 | 2 | 3 | 2026-06-16 | - | MIT |
+| 43 | [CortexReach/memory-lancedb-pro](https://github.com/CortexReach/memory-lancedb-pro) | 6 | 4,434 | 0 | 0 | -5 | -12 | -19 | 717 | -1 | -6 | -9 | 2026-12-15 | v1.1.0-beta.10 (2026-03-23) | - |
 
 [Back to README](../README.md)
